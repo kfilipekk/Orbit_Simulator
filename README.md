@@ -38,9 +38,7 @@ A MATLAB-based orbital simulation and state estimation tool using Unscented Kalm
 - Canberra (35.4033°S, 148.9819°E)
 ```
 
-</div>
-
-The simulator provides comprehensive visualization tools including:
+Visualization outputs include:
 - Real-time 3D trajectory plotting
 - Ground track visualization
 - Sky plot for visibility analysis
@@ -51,7 +49,7 @@ The simulator provides comprehensive visualization tools including:
 ## Technical Implementation
 
 The simulator implements:
-- Unscented Kalman Filter for robust state estimation
+- Unscented Kalman Filter for nonlinear state estimation
 - Complete orbital dynamics with major perturbations
 - F10.7-based atmospheric density modeling
 - Earth rotation and coordinate transforms
